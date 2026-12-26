@@ -1,6 +1,0 @@
-{
-  "name": "Arrow Escape",
-  "description": "A colorful tactile arrow-block puzzle game. Clear the grid across 24 solvable levels by tapping unobstructed arrows.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

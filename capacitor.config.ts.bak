@@ -1,9 +1,0 @@
-import type { CapacitorConfig } from '@capacitor/cli';
-
-const config: CapacitorConfig = {
-  appId: 'com.shubh.arrowescape',
-  appName: 'Arrow Escape',
-  webDir: 'dist'
-};
-
-export default config;
