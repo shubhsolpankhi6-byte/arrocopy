@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Arrow Escape</string>
+    <string name="title_activity_main">Arrow Escape</string>
+    <string name="package_name">com.shubh.arrowescape</string>
+    <string name="custom_url_scheme">com.shubh.arrowescape</string>
+    <string name="admob_app_id">ca-app-pub-5346639352941935~6066437512</string>
+</resources>
