@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.idea/
+*.iml
+android/local.properties
+android/.gradle/
+android/**/build/
+*.backup
+*.bak
+android-final-repair-backup/
+android-gradle-backup/
+arrow-escape-github-kit.zip
+github-project-audit.txt
+.DS_Store
+Thumbs.db
